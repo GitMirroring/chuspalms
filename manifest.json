@@ -1,0 +1,76 @@
+// ChuspaLMS: Client hybridization used as substitute for the proprietary to access learning management systems.
+// Copyright (C) 2019, 2020  Adonay "adfeno" Felipe Nogueira <https://libreplanet.org/wiki/User:Adfeno> <adfeno@hyperbola.info>
+// 
+// This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+// 
+// This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+// 
+// You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
+// 
+// As additional permission under GNU GPL version 3 section 7, you may distribute non-source (e.g., minimized or compacted) forms of that code without the copy of the GNU GPL normally required by section 4, provided you include this license notice and a URL through which recipients can access the Corresponding Source.
+{
+	"manifest_version": 2,
+	"name": "ChuspaLMS",
+	"author": "Adonay \"adfeno\" Felipe Nogueira <https://libreplanet.org/wiki/User:Adfeno> <adfeno@hyperbola.info>",
+	"description": "__MSG_extension_description__",
+	"version": "1.2",
+	"default_locale": "en",
+	"permissions": [
+		"webRequest",
+		"webRequestBlocking",
+		"*://www.escolavirtual.gov.br/*",
+		"*://lms.unimestre.com/*"
+		
+	],
+	"background": {
+		"scripts": [
+			"js/background.js"
+		]
+	},
+	"content_scripts": [{
+		"matches": [
+				"*://www.escolavirtual.gov.br/*"
+			],
+			"css": [
+				"css/common.css",
+				"css/brazil_virtual_school.css"
+			],
+			"js": [
+				"js/common.js",
+				"js/brazil_virtual_school.js"
+			]
+		},
+		{"all_frames": true,
+			"matches": [
+				"*://unimestre.avantis.edu.br/*",
+				"*://unimestre.uniavan.edu.br/*"
+			],
+			"css": [
+				"css/common.css",
+				"css/uniavan_unimestre_instance.css"
+			],
+			"js": [
+				"js/common.js",
+				"js/uniavan_unimestre_instance.js"
+			]
+		},
+		{"all_frames": true,
+			"matches": [
+				"*://lms.unimestre.com/*"
+			],
+			"css": [
+				"css/common.css",
+				"css/lms_from_unimestre.css"
+			],
+			"js": [
+				"js/common.js",
+				"js/lms_from_unimestre.js"
+			]
+		}
+	],
+	"browser_specific_settings": {
+		"gecko": {
+			"id": "chuspalms@adfeno"
+		}
+	}
+}

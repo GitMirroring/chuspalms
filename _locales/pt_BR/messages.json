@@ -1,0 +1,198 @@
+// ChuspaLMS: Client hybridization used as substitute for the proprietary to access learning management systems.
+// Copyright (C) 2019, 2020  Adonay "adfeno" Felipe Nogueira <https://libreplanet.org/wiki/User:Adfeno> <adfeno@hyperbola.info>
+// 
+// This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
+// 
+// This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for more details.
+// 
+// You should have received a copy of the GNU General Public License along with this program.  If not, see <https://www.gnu.org/licenses/>.
+// 
+// As additional permission under GNU GPL version 3 section 7, you may distribute non-source (e.g., minimized or compacted) forms of that code without the copy of the GNU GPL normally required by section 4, provided you include this license notice and a URL through which recipients can access the Corresponding Source.
+{
+	"extension_name": {
+		"message": "ChuspaLMS",
+		"description": "Name of the extension."
+	},
+	"extension_description": {
+		"message": "Cliente híbrido usado para substituir o proprietário para acessar ambientes virtuais de apredizagem.",
+		"description": "Description of the extension."
+	},
+	"attempts_left": {
+		"message": "Tentativas restantes: $ATTEMPTS$",
+		"description": "Displays the remaining attempts for the activity.",
+		"placeholders": {
+			"attempts": {
+				"content": "$1",
+				"example": "4"
+			}
+		}
+	},
+	"discipline_chat": {
+		"message": "Chat"
+	},
+	"discipline_material": {
+		"message": "Material"
+	},
+	"discipline_forum": {
+		"message": "Fórum"
+	},
+	"done": {
+		"message": "Feito"
+	},
+	"download": {
+		"message": "Baixar"
+	},
+	"error_unhandled_response_status": {
+		"message": "O ChuspaLMS recebeu uma resposta HTTP não esperada.\nA requisição ou a resposta foram impressas no relatório de depuração do teu navegador para esta página para que possas adaptar tua cópia de ChuspaLMS de acordo com a resposta do servidor ou contatar os desenvolvedores de ChuspaLMS.",
+		"description": "When a given Fetch API Response has an HTTP status code or condition that weren't expected."
+	},
+	"form_submission_succeeded": {
+		"message": "O formulário foi enviado com sucesso."
+	},
+	"grade": {
+		"message": "Nota: $GRADE$/$WEIGHT$",
+		"description": "Displays the achieved grade over the maximum weight of the activity.",
+		"placeholders": {
+			"grade": {
+				"content": "$1",
+				"example": "4.5"
+			},
+			"weight": {
+				"content": "$2",
+				"example": "7"
+			}
+		}
+	},
+	"last_file_sent" :{
+		"message": "Último arquivo enviado"
+	},
+	"last_text_sent" :{
+		"message": "Último texto enviado"
+	},
+	"no_content": {
+		"message": "Nenhum conteúdo disponível."
+	},
+	"reviewers_message": {
+		"message": "Mensagem do revisor"
+	},
+	"seen": {
+		"message": "Visto"
+	},
+	"send_work": {
+		"message": "Enviar trabalho"
+	},
+	"start_test": {
+		"message": "Iniciar prova"
+	},
+	"submit": {
+		"message": "Enviar",
+		"description": "Displayed for a button to submit a form."
+	},
+	"syntaxerror_invalid_date_or_time_string": {
+		"message": "A variável $NAME$ de valor \"$VALUE$\" descreve uma data ou horário mal formados. O formato esperado para datas é \"31/12/1998\" e qualquer um de \"23\", \"23:59\", \"23:59:59\", \"23:59:59.123\" ou \"23:59:59,123\" para horários.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"value": {
+				"content": "$2"
+			}
+		}
+	},
+	"syntaxerror_invalid_selectors_string": {
+		"message": "A variável $NAME$ de valor \"$VALUE$\" descreve seletores mal formados. O formato espereado é similar a \"nivel_1[nivel_2][nivel_3]\"",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"value": {
+				"content": "$2"
+			}
+		}
+	},
+	"typeerror_instanceof_expected": {
+		"message": "A variável $NAME$ deve ser uma instância não vazia de pelo menos um dos seguintes construtores: $INSTANCEOF$.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"instanceof": {
+				"content": "$2",
+				"example": "Array"
+			}
+		}
+	},
+	"typeerror_instanceof_unexpected": {
+		"message": "A variável $NAME$ não deve ser uma instância dos seguintes construtores: $INSTANCEOF$.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"instanceof": {
+				"content": "$2",
+				"example": "Array"
+			}
+		}
+	},
+	"typeerror_node_has_parent": {
+		"message": "Nó representado pela variável $NAME$ já tem um pai.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			}
+		}
+	},
+	"typeerror_type_and_subtype_expected": {
+		"message": "A variável $NAME$ (tipo e subtipo: $ORIGINAL$) não deve ser vazia e, além disso, ao menos um dos seguintes pares de tipo e subtipo era esperado: $EXPECTED$.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"original": {
+				"content": "$2",
+				"example": "[object Array]"
+			},
+			"expected": {
+				"content": "$3",
+				"example": "[object Date]"
+			}
+		}
+	},
+	"typeerror_type_and_subtype_unexpected": {
+		"message": "A variável $NAME$ possui um tipo e subtipo proibido.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"original": {
+				"content": "$2",
+				"example": "[object Array]"
+			}
+		}
+	},
+	"typeerror_undefined_variable": {
+		"message": "Variável $NAME$ indefinida.",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			}
+		}
+	},
+	"view": {
+		"message": "Ver"
+	},
+	"warn_ignored_arguments": {
+		"message": "A variável $NAME$ tem um número excessivo de argumentos ($ORIGINAL$) quando comparado com o esperado ($EXPECTED$).",
+		"placeholders": {
+			"name": {
+				"content": "$1"
+			},
+			"original": {
+				"content": "$2"
+			},
+			"expected": {
+				"content": "$3"
+			}
+		}
+	}
+}
